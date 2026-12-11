@@ -45,12 +45,6 @@ data/raw/test/dr/
 
 Run `python training/train.py` after adding both training and test images. It writes `models/dr_model.pth` and metadata. Run `python training/evaluate.py` to report accuracy, precision, recall, F1, and a confusion matrix.
 
-## Architecture and roles
-
-See `docs/ARCHITECTURE.md` for the data flow and `CONTRIBUTING.md` for branch workflow.
-
-Person 1 owns `training/`, `src/model.py`, and `models/`. Person 2 owns `src/gradcam.py` and its tests. Person 3 owns `app.py`. Person 4 owns preprocessing, inference, configuration, utility modules, dataset layout, and integration tests.
-
 ## Limitations and disclaimer
 
 No trained medical model or clinical validation is included. Demo-mode values and visualizations are illustrative only. AI-assisted screening only: this tool is not a medical diagnosis and must not replace assessment by a qualified healthcare professional.
